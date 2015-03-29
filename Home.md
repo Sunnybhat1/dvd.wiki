@@ -8,3 +8,6 @@ adobe phonegap build (https://build.phonegap.com/)
 
 to open a file:  nano form1.php 
 
+to save the code just CTRL+o press Enter 
+
+
