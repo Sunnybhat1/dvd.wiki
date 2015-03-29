@@ -12,4 +12,6 @@ to save the code just CTRL+o press Enter
 
 pwd - to find where I am 
 
+php -l : it checks the syntax of a php file to see if there's any errors 
+
 
