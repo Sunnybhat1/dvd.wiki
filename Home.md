@@ -16,4 +16,6 @@ php -l filename : it checks the syntax of a php file to see if there's any error
 
 /Applications/MAMP/Library/bin: directory of mysql binary is in 
 
+./mysql -uroot -p -h localhost : prompt the password and the host is local host 
+
 
