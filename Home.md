@@ -10,4 +10,6 @@ to open a file:  nano form1.php
 
 to save the code just CTRL+o press Enter 
 
+pwd - to find where I am 
+
 
