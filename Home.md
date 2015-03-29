@@ -1,0 +1,7 @@
+Welcome to the dvd wiki!
+
+Programs I used for development:
+
+http://brew.sh/ (easy way to install opensource programs/tools on osx ex: brew install python)
+iterm (http://iterm2.com/)
+adobe phonegap build (https://build.phonegap.com/)
